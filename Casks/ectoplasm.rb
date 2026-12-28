@@ -2,8 +2,7 @@ cask "ectoplasm" do
   version "2026.12.27"
   sha256 "c9d0eed04a7e12a93a1b2c01d4cd171737451d7150ae855a7aae839b714e4a15"
 
-  url "https://github.com/osc508/ectoplasm/releases/download/v#{version}/Ectoplasm-macos.zip",
-      verified: "github.com/osc508/ectoplasm/"
+  url "https://github.com/osc508/ectoplasm/releases/download/v#{version}/Ectoplasm-macos.zip"
   name "Ectoplasm"
   desc "Terminal emulator with OSC 508 support for screen readers"
   homepage "https://osc508.github.io/ectoplasm/"
