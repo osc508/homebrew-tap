@@ -1,12 +1,40 @@
-# OSC 508 Homebrew tap
+# OSC 508 packages
 
-Programs for trying [OSC 508](https://osc508.github.io) with a screen reader on
-macOS.
+Homebrew and Scoop packages of programs for trying
+[OSC 508](https://osc508.github.io) with a screen reader. The
+[Downloads page](https://osc508.github.io/downloads/) explains how to install
+each one.
+
+With Homebrew, on macOS:
 
 ```sh
-brew install --cask osc508/tap/ectoplasm osc508/tap/fzf-osc508
+brew install --cask osc508/tap/ectoplasm osc508/tap/fzf
+```
+
+With [Scoop](https://scoop.sh), on Windows:
+
+```sh
+scoop bucket add osc508 https://github.com/osc508/homebrew-tap
+scoop install osc508/fzf
 ```
 
 - `ectoplasm` is [Ectoplasm](https://osc508.github.io/ectoplasm/), a Ghostty fork
-  with OSC 508 patched in.
-- `fzf-osc508` is a version of fzf that supports OSC 508, to try in it.
+  with OSC 508 patched in. It's only for macOS so far.
+- `fzf` is [our version of fzf](https://osc508.github.io/downloads/fzf/), to try
+  in it. It takes the place of the normal fzf.
+
+## Making a release
+
+The files are in the releases of [our fork](https://github.com/osc508/fzf) of
+each program. To make a new one, with its date as the version:
+
+1. On Linux, run `scripts/build.sh 2026.12.28`. That makes the Linux and Windows
+   files in `scripts/out`.
+2. Copy that folder to a Mac and run `scripts/mac.sh` there. It signs the Mac
+   files, sends them to Apple to be notarised, and lists all the checksums.
+3. Run `scripts/packages.sh 2026.12.28`, which updates `Casks` and `bucket`.
+4. In the fork, publish the files as a release with the tag `osc508-2026.12.28`.
+   Tags that start with a `v` would set off fzf's own release workflow.
+5. Commit and push this repository.
+
+Do this when the original program fixes a security problem, too.

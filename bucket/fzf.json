@@ -1,0 +1,19 @@
+{
+    "version": "2026.12.28",
+    "description": "Fuzzy finder that describes its interface to screen readers",
+    "homepage": "https://osc508.github.io/downloads/fzf/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/osc508/fzf/releases/download/osc508-2026.12.28/fzf-windows-amd64.zip",
+            "hash": "1bdf67d2233341799b86e3a15650f99dc93c42814e31dff695a939a3fd115d54",
+            "extract_dir": "fzf-windows-amd64"
+        },
+        "arm64": {
+            "url": "https://github.com/osc508/fzf/releases/download/osc508-2026.12.28/fzf-windows-arm64.zip",
+            "hash": "204725cda37b22944734ddc1a8274a039e051caa26fe176b06ae910c0779cb95",
+            "extract_dir": "fzf-windows-arm64"
+        }
+    },
+    "bin": "fzf.exe"
+}
