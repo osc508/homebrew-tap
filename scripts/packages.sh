@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Writes the Homebrew casks and Scoop manifests for what's in out/. Run it
-# after build.sh and mac.sh. It changes files only, and publishes nothing.
+# after build.sh or opencode.sh, and mac.sh. It changes files only, and publishes nothing.
 #
 # Usage: ./packages.sh VERSION
 # PROGRAMS picks one of them, as in build.sh.
@@ -17,15 +17,27 @@ for p in ${PROGRAMS:-fzf lazygit}; do
   case $p in
     fzf) title="fzf with OSC 508" desc="Fuzzy finder that describes its interface to screen readers" ;;
     lazygit) title="lazygit with OSC 508" desc="Git interface that describes itself to screen readers" ;;
+    opencode) title="OpenCode with OSC 508" desc="AI coding agent that describes its interface to screen readers" ;;
   esac
+  if [[ $p == opencode ]]; then
+    # One file for each processor. The others have one for both.
+    mac="    arch arm: \"arm64\", intel: \"amd64\"
+
+    sha256 arm:   \"$(sum "$p-macos-arm64.zip")\",
+           intel: \"$(sum "$p-macos-amd64.zip")\"
+
+    url \"$base/$p/releases/download/osc508-#{version}/$p-macos-#{arch}.zip\""
+  else
+    mac="    sha256 \"$(sum "$p-macos.zip")\"
+
+    url \"$base/$p/releases/download/osc508-#{version}/$p-macos.zip\""
+  fi
   cat > "$tap/Casks/$p.rb" <<CASK
 cask "$p" do
   version "$version"
 
   on_macos do
-    sha256 "$(sum "$p-macos.zip")"
-
-    url "$base/$p/releases/download/osc508-#{version}/$p-macos.zip"
+$mac
 
     depends_on macos: :ventura
 

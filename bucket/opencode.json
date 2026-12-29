@@ -1,0 +1,19 @@
+{
+    "version": "2026.12.29",
+    "description": "AI coding agent that describes its interface to screen readers",
+    "homepage": "https://osc508.github.io/downloads/opencode/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/osc508/opencode/releases/download/osc508-2026.12.29/opencode-windows-amd64.zip",
+            "hash": "ec230a9a7160eca09fab824bdfee88760769b4342a2b4161be290cdfbd5bf38a",
+            "extract_dir": "opencode-windows-amd64"
+        },
+        "arm64": {
+            "url": "https://github.com/osc508/opencode/releases/download/osc508-2026.12.29/opencode-windows-arm64.zip",
+            "hash": "669396a01e0b8218fd8cd8a7bdf14abd7837b3f00a921ecbdf310c7a50d52861",
+            "extract_dir": "opencode-windows-arm64"
+        }
+    },
+    "bin": "opencode.exe"
+}
