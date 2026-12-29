@@ -1,6 +1,6 @@
 cask "ectoplasm" do
-  version "2026.12.29"
-  sha256 "fa0d3d0fcf27f44ba10bc5123b270476e048e32a9347ceb8d3c0be5d9de6a6ff"
+  version "2026.12.29.1"
+  sha256 "7118d7d656f0cb149f44923eaa6b84d96c364fbef6ab80fa92a2d5252b96b92c"
 
   url "https://github.com/osc508/ectoplasm/releases/download/v#{version}/Ectoplasm-macos.zip"
   name "Ectoplasm"
