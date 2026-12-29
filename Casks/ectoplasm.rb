@@ -5,7 +5,7 @@ cask "ectoplasm" do
   url "https://github.com/osc508/ectoplasm/releases/download/v#{version}/Ectoplasm-macos.zip"
   name "Ectoplasm"
   desc "Terminal emulator with OSC 508 support for screen readers"
-  homepage "https://osc508.github.io/ectoplasm/"
+  homepage "https://osc508.github.io/downloads/ectoplasm/"
 
   depends_on macos: :ventura
 

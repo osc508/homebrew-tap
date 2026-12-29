@@ -24,8 +24,8 @@ scoop bucket add osc508 https://github.com/osc508/homebrew-tap
 scoop install osc508/fzf osc508/lazygit osc508/opencode
 ```
 
-- `ectoplasm` is [Ectoplasm](https://osc508.github.io/ectoplasm/), a Ghostty fork
-  with OSC 508 patched in. It's only for macOS so far.
+- `ectoplasm` is [Ectoplasm](https://osc508.github.io/downloads/ectoplasm/), a
+  Ghostty fork with OSC 508 patched in. It's only for macOS so far.
 - `fzf` is [our version of fzf](https://osc508.github.io/downloads/fzf/), to try
   in it. It takes the place of the normal fzf.
 - `lazygit` is [our version of lazygit](https://osc508.github.io/downloads/lazygit/).
