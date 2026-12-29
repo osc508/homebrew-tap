@@ -35,8 +35,11 @@ scoop install osc508/fzf osc508/lazygit osc508/opencode
 
 ## Making a release
 
-The files are in the releases of [our fork](https://github.com/osc508/fzf) of
-each program. To make a new one, with its date as the version:
+The files are in the releases of our forks of
+[fzf](https://github.com/osc508/fzf),
+[lazygit](https://github.com/osc508/lazygit) and
+[OpenCode](https://github.com/osc508/opencode). To make a new one, with its date
+as the version:
 
 1. On Linux, run `scripts/build.sh 2026.12.28`. That makes the Linux and Windows
    files in `scripts/out`. For OpenCode, run `scripts/opencode.sh` instead, with
