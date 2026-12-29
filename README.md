@@ -8,20 +8,22 @@ each one.
 With Homebrew, on macOS:
 
 ```sh
-brew install --cask osc508/tap/ectoplasm osc508/tap/fzf
+brew install --cask osc508/tap/ectoplasm osc508/tap/fzf osc508/tap/lazygit
 ```
 
 With [Scoop](https://scoop.sh), on Windows:
 
 ```sh
 scoop bucket add osc508 https://github.com/osc508/homebrew-tap
-scoop install osc508/fzf
+scoop install osc508/fzf osc508/lazygit
 ```
 
 - `ectoplasm` is [Ectoplasm](https://osc508.github.io/ectoplasm/), a Ghostty fork
   with OSC 508 patched in. It's only for macOS so far.
 - `fzf` is [our version of fzf](https://osc508.github.io/downloads/fzf/), to try
   in it. It takes the place of the normal fzf.
+- `lazygit` is [our version of lazygit](https://osc508.github.io/downloads/lazygit/).
+  It takes the place of the normal lazygit.
 
 ## Making a release
 
