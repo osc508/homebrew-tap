@@ -1,8 +1,8 @@
 cask "fzf" do
-  version "2026.12.28"
+  version "2026.12.29"
 
   on_macos do
-    sha256 "7a2949896db755fa3f4a739d7618ca03d12f1dfe2b6ed4acd12237a8eae00064"
+    sha256 "a948f976efb271786cbe0fc68f8a1f1e829e74ec3426ee06be75341ce8e802b4"
 
     url "https://github.com/osc508/fzf/releases/download/osc508-#{version}/fzf-macos.zip"
 
@@ -13,8 +13,8 @@ cask "fzf" do
   on_linux do
     arch arm: "arm64", intel: "amd64"
 
-    sha256 arm64_linux:  "87431bc388ba56b70a62730385148f4e6d022eaf19935d29ba1bba96b5e5a8cd",
-           x86_64_linux: "1f968b7ac3a0a650f2a36dd319d03c255e467a5d81aa0b704775c035daeba092"
+    sha256 arm64_linux:  "f3cbc1915865671dd32a69213b09188b682a0e65a9ec370a9bdb1b5fcceccc2e",
+           x86_64_linux: "36cf18c878a4eb97909ddd44db645984db2bcac3e53ae34936fcd0d40bc942c5"
 
     url "https://github.com/osc508/fzf/releases/download/osc508-#{version}/fzf-linux-#{arch}.tar.gz"
 

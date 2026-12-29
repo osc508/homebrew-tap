@@ -1,8 +1,8 @@
 cask "lazygit" do
-  version "2026.12.29.1"
+  version "2026.12.29.2"
 
   on_macos do
-    sha256 "07d64c9f3a1c24d0f15211cc6ea9aad0451b03662cd670e69445889d0515614b"
+    sha256 "d55a50a30942e20c0d2181fb804f4373e2ff26625a9ccc287ba5db389be8854f"
 
     url "https://github.com/osc508/lazygit/releases/download/osc508-#{version}/lazygit-macos.zip"
 
@@ -13,8 +13,8 @@ cask "lazygit" do
   on_linux do
     arch arm: "arm64", intel: "amd64"
 
-    sha256 arm64_linux:  "6c94e9c1b0da6d77db9c1dc2207d719afd16e80423f1d90aee66fbc61d6f7a83",
-           x86_64_linux: "213f414479b12d65dd4765f4799a1c85bc2930e546975852bd73a1c8da75dd8f"
+    sha256 arm64_linux:  "36c57c1eb0d7dc2fb723bf3260426e4e6d1e74c7844aacae47f00344bb9e41a4",
+           x86_64_linux: "b1b5d7f9897d398f3be194f80eb5eb6dea0df8e57d9f2960fed47703428a96fa"
 
     url "https://github.com/osc508/lazygit/releases/download/osc508-#{version}/lazygit-linux-#{arch}.tar.gz"
 
