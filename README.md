@@ -5,10 +5,16 @@ Homebrew and Scoop packages of programs for trying
 [Downloads page](https://osc508.github.io/downloads/) explains how to install
 each one.
 
-With Homebrew, on macOS:
+With [Homebrew](https://brew.sh), on macOS:
 
 ```sh
 brew install --cask osc508/tap/ectoplasm osc508/tap/fzf osc508/tap/lazygit osc508/tap/opencode
+```
+
+With Homebrew, on Linux, where there's no Ectoplasm yet:
+
+```sh
+brew install --cask osc508/tap/fzf osc508/tap/lazygit osc508/tap/opencode
 ```
 
 With [Scoop](https://scoop.sh), on Windows:
