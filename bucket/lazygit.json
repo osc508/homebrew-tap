@@ -1,17 +1,17 @@
 {
-    "version": "2026.12.29",
+    "version": "2026.12.29.1",
     "description": "Git interface that describes itself to screen readers",
     "homepage": "https://osc508.github.io/downloads/lazygit/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/osc508/lazygit/releases/download/osc508-2026.12.29/lazygit-windows-amd64.zip",
-            "hash": "e8fafefcc046c667541bca59c6129b8ab0b4f569bf7873b0494b170c389d2c26",
+            "url": "https://github.com/osc508/lazygit/releases/download/osc508-2026.12.29.1/lazygit-windows-amd64.zip",
+            "hash": "0abb7c2d1dfb9804253d31fa838dd8eb3ff9e735a84a4a14273bdb8b6bdb543d",
             "extract_dir": "lazygit-windows-amd64"
         },
         "arm64": {
-            "url": "https://github.com/osc508/lazygit/releases/download/osc508-2026.12.29/lazygit-windows-arm64.zip",
-            "hash": "b15cdd3d3d5603071627f5c7547e56f13ceaab4562ffb1bfce31dcbcf9ffc6f7",
+            "url": "https://github.com/osc508/lazygit/releases/download/osc508-2026.12.29.1/lazygit-windows-arm64.zip",
+            "hash": "fb47accb1e8f95e0a4e7c746490da8ebbb6ce4707afb04c9914df2fb9cb906a0",
             "extract_dir": "lazygit-windows-arm64"
         }
     },
