@@ -11,7 +11,8 @@ With [Homebrew](https://brew.sh), on macOS:
 brew install --cask osc508/tap/ectoplasm osc508/tap/fzf osc508/tap/lazygit osc508/tap/opencode
 ```
 
-With Homebrew, on Linux, where there's no Ectoplasm yet:
+With Homebrew, on Linux, where Ectoplasm has
+[its own packages](https://osc508.github.io/downloads/ectoplasm/#linux):
 
 ```sh
 brew install --cask osc508/tap/fzf osc508/tap/lazygit osc508/tap/opencode
@@ -21,11 +22,11 @@ With [Scoop](https://scoop.sh), on Windows:
 
 ```sh
 scoop bucket add osc508 https://github.com/osc508/homebrew-tap
-scoop install osc508/fzf osc508/lazygit osc508/opencode
+scoop install osc508/ectoplasm osc508/fzf osc508/lazygit osc508/opencode
 ```
 
 - `ectoplasm` is [Ectoplasm](https://osc508.github.io/downloads/ectoplasm/), a
-  Ghostty fork with OSC 508 patched in. It's only for macOS so far.
+  Ghostty fork with OSC 508 patched in. Homebrew only has it for macOS.
 - `fzf` is [our version of fzf](https://osc508.github.io/downloads/fzf/), to try
   in it. It takes the place of the normal fzf.
 - `lazygit` is [our version of lazygit](https://osc508.github.io/downloads/lazygit/).
@@ -53,3 +54,8 @@ as the version:
 5. Commit and push this repository.
 
 Do this when the original program fixes a security problem, too.
+
+Ectoplasm is released from [its own
+repository](https://github.com/osc508/ectoplasm/blob/main/DEVELOPMENT.md#making-a-release).
+After a release, run `scripts/ectoplasm.sh`, which updates its cask and its Scoop
+manifest, then commit and push.
