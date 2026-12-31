@@ -1,12 +1,12 @@
 {
-    "version": "2026.12.30",
+    "version": "2026.12.31",
     "description": "Terminal emulator with OSC 508 support for screen readers",
     "homepage": "https://osc508.github.io/downloads/ectoplasm/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/osc508/ectoplasm/releases/download/v2026.12.30/Ectoplasm-windows-amd64.zip",
-            "hash": "8681ef979008665169bf98bce209bb0c8730d28cdeeec667f7a7f50fa748c988",
+            "url": "https://github.com/osc508/ectoplasm/releases/download/v2026.12.31/Ectoplasm-windows-amd64.zip",
+            "hash": "c1ca2c5951f0cbeaf445f7792602cc6c065d1cab9c945adc3769ea1d5433e6ac",
             "extract_dir": "ectoplasm"
         }
     },
